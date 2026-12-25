@@ -1,0 +1,11 @@
+﻿customer_id,name,email,phone,city,signup_date
+C001,john smith,JOHN@email.com,123-456-7890,New York,2026-01-05
+C002,John Smith,john@email.com,123-456-7890,New York,2026-01-05
+C003,SARAH JONES,sarah@email, ,CHICAGO,2026-01-08
+C004,Mike Brown,mike@email.com,555 123 4567,los angeles,2026-01-10
+C005,Emily Davis,emily@email.com,555-987-6543,Miami,2026-01-12
+C006,David Wilson,,555-111-2222,HOUSTON,2026-01-15
+C007,Lisa Anderson,lisa@email.com,,Boston,2026-01-17
+C008,Robert Taylor,robert@email.com,555.333.4444,Seattle,2026-01-18
+C009,Anna White,anna@email.com,555-777-8888,Denver,2026-01-20
+C010,Peter Clark,peter@email.com,555-222-3333,New York,2026-01-22
