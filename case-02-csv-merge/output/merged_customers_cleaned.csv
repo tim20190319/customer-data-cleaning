@@ -1,0 +1,14 @@
+﻿customer_id,name,email,phone,city,signup_date,email_valid,missing_fields,records_merged,source_files
+C009,John Smith,john@email.com,1234567890,New York,2026-02-01,True,,2,"customers_february.csv, customers_january.csv"
+C010,Peter Clark,peter@email.com,5558889999,New York,2026-02-03,True,,1,customers_february.csv
+C011,Sarah Jones,sarah@email.com,5551112222,Chicago,2026-02-05,True,,2,"customers_february.csv, customers_january.csv"
+C012,Olivia Martin,olivia@email.com,5559990000,Austin,2026-02-07,True,,1,customers_february.csv
+C013,James Lee,james@email.com,,San Diego,2026-02-09,True,phone,1,customers_february.csv
+C014,Maria Garcia,maria@email,5550001111,Miami,2026-02-11,False,invalid_email,1,customers_february.csv
+C015,Robert Taylor,robert@email.com,5556667777,Seattle,2026-02-13,True,,2,"customers_february.csv, customers_january.csv"
+C016,William Moore,william@email.com,5551234567,Dallas,2026-02-15,True,,1,customers_february.csv
+C003,Michael Brown,michael@email.com,5552223333,Los Angeles,2026-01-10,True,,1,customers_january.csv
+C004,Emily Davis,emily@email.com,5553334444,Miami,2026-01-12,True,,1,customers_january.csv
+C005,David Wilson,,5554445555,Houston,2026-01-15,False,email,1,customers_january.csv
+C006,Lisa Anderson,lisa@email.com,,Boston,2026-01-17,True,phone,1,customers_january.csv
+C008,Anna White,anna@email.com,5557778888,Denver,2026-01-20,True,,1,customers_january.csv
