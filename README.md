@@ -131,3 +131,19 @@ Real client data should only be processed with proper authorization. Sensitive c
 - OpenPyXL
 - CSV
 - Microsoft Excel
+## Case Study 02: Multiple CSV Files Merge & Deduplication
+
+A Python automation workflow that combines multiple customer CSV files, standardizes records, identifies duplicate customers, and merges missing information.
+
+**Demo project:** All data is synthetic sample data, not real client data.
+
+| Metric | Result |
+|---|---:|
+| Source CSV files | 2 |
+| Original records | 16 |
+| Unique customer records | 13 |
+| Duplicate records merged | 3 |
+
+**Features:** CSV merging, customer deduplication, field standardization, missing-data recovery, source tracking, and Excel quality reporting.
+
+[View Case Study 02](case-02-csv-merge/README.md)
