@@ -147,3 +147,34 @@ A Python automation workflow that combines multiple customer CSV files, standard
 **Features:** CSV merging, customer deduplication, field standardization, missing-data recovery, source tracking, and Excel quality reporting.
 
 [View Case Study 02](case-02-csv-merge/README.md)
+
+## Case Study 03: Excel Data Quality Audit & Reporting
+
+An automated Excel auditing tool that analyzes sales records, detects data quality issues, classifies findings by severity, and generates a formatted Excel report with a dashboard.
+
+**Demo project:** 100 synthetic sales records. No real customer data is included.
+
+| Metric | Result |
+|---|---:|
+| Total records | 100 |
+| Issue occurrences | 88 |
+| Custom quality score | 90.22% |
+| High severity | 17 |
+| Medium severity | 0 |
+| Low severity | 71 |
+
+**Features:** Required field validation, email validation, duplicate order ID detection, date validation, quantity and price checks, country and payment status consistency checks, severity classification, and automated Excel dashboard reporting.
+
+[View Case Study 03](case-03-excel-quality-audit/README.md)
+
+---
+
+## Portfolio Summary
+
+| Project | Main Capabilities |
+|---|---|
+| Case 01 | Customer data cleaning and standardization |
+| Case 02 | Multiple CSV merging and customer deduplication |
+| Case 03 | Excel data quality auditing and reporting |
+
+All three projects use synthetic demonstration data.
